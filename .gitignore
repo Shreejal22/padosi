@@ -1,0 +1,13 @@
+# Compiled & build artifacts
+target/
+dist/
+build/
+node_modules/
+
+# Environment & IDE
+.env
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log

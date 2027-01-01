@@ -1,0 +1,10 @@
+ALTER TABLE users ADD COLUMN auth_provider VARCHAR(30) NOT NULL DEFAULT 'LOCAL';
+ALTER TABLE users ADD COLUMN google_sub VARCHAR(128);
+ALTER TABLE users ADD COLUMN avatar_url VARCHAR(500);
+ALTER TABLE users ADD COLUMN default_upi_id VARCHAR(120);
+
+ALTER TABLE order_polls ADD COLUMN host_upi_id VARCHAR(120);
+ALTER TABLE order_polls ADD COLUMN host_upi_name VARCHAR(120);
+ALTER TABLE order_polls ADD COLUMN host_qr_image_url TEXT;
+
+ALTER TABLE cart_items ADD COLUMN host_status VARCHAR(30) NOT NULL DEFAULT 'REQUESTED';
